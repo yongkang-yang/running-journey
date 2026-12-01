@@ -1,12 +1,12 @@
 {
   "workspace": "yongkang",
-  "web_url": "https://app.plane.so/yongkang",
+  "web_url": "https://oci-tokyo-openclaw.tail2ed37d.ts.net:9444/yongkang",
   "projects": [
     {
-      "id": "e0f81045-3bc1-4771-b018-bc6f5ec9d63e",
+      "id": "24e3725d-610f-4af6-9b15-bdd446d9bfa5",
       "identifier": "RUN",
       "name": "Running Journey",
-      "url": "https://app.plane.so/yongkang/projects/e0f81045-3bc1-4771-b018-bc6f5ec9d63e/work-items/"
+      "url": "https://oci-tokyo-openclaw.tail2ed37d.ts.net:9444/yongkang/projects/24e3725d-610f-4af6-9b15-bdd446d9bfa5/work-items/"
     }
   ]
 }
